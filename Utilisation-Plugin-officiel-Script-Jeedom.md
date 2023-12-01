@@ -13,3 +13,9 @@ Chez moi, les objets sont rattaché à maison d'ou la présence du choix maison 
 Il faut impérativement qu'il soit actif, visible et energie ne sont pas obligatoire, car cet objet script ne sera pas utilisé en direct, mais utilisé par un Virtuel que nous créerons plus tard
  
 <img src="https://github.com/fran6t/FT_TP110/assets/4406087/4b05f4ca-ec34-48d9-a6a9-5222731d6741" alt="Exemple de définition de l'objet" width="500"/>
+
+Nous partons du principe que vous avez déjà placé le programme ft_tp110 au bon endroit avec son fichier de configuration il va alors suffir de ce débrouiller à obtenir le méme écran que ci-dessous il y a 5 commandes script de type action vous pouvez voir comment sont passés less arguments ci-dessous 
+
+ 
+![Creation-Objet-Jeedom-Script-2](https://github.com/fran6t/FT_TP110/assets/4406087/01b04d3c-9bc2-4bfc-8dad-3cf1044eae2e)
+
