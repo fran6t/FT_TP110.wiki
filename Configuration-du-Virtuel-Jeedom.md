@@ -4,10 +4,15 @@ Pour configurer ce virtuel suivez les étapes suivantes :
 
 Pour fonctionner, ce virtuel repose sur deux autres objets, un objet Script c'est lui qui réellement permet de faire les actions comme la mise en route ou l'arret de la prise, et l'objet MQTT qui permet d'obtenir le rafraichissement de la puissance qui traverse la prise
 
-1. **Rendez vous dans la partie gestion des virtuels :**
-   Les virtuels sont rangés dans la catégorie "Programmation". Accédez à "Plugins" -> "Programmation" -> "Virtuel" et cliquez sur l'icône "Ajouter".
+Exemple du virtuel que nous allons créer 
 
 ![Creation-Objet-Jeedom-Virtuel-0](https://github.com/fran6t/FT_TP110/assets/4406087/7d2df66f-f5c2-4134-b314-b2571cc10378)
+
+1. **Rendez vous dans la partie gestion des virtuels :**
+   Les virtuels sont rangés dans la catégorie "Programmation". Accédez à "Plugins" -> "Programmation" -> "Virtuel" et cliquez sur l'icône "Ajouter".
+![Creation-Objet-Jeedom-Virtuel-1](https://github.com/fran6t/FT_TP110/assets/4406087/3840b64b-693d-4aa8-9c10-9aa5383057eb)
+
+
 
 
 2. **Installation du Plugin Script :**
@@ -17,7 +22,8 @@ Pour fonctionner, ce virtuel repose sur deux autres objets, un objet Script c'es
    - Assurez-vous que l'objet script est actif.
    - La visibilité et l'énergie ne sont pas obligatoires, car cet objet script ne sera pas utilisé directement, mais plutôt par un virtuel que nous créerons ultérieurement.
 
-   ![Exemple de définition de l'objet](https://github.com/fran6t/FT_TP110/assets/4406087/4b05f4ca-ec34-48d9-a6a9-5222731d6741)
+![Creation-Objet-Jeedom-Virtuel-2](https://github.com/fran6t/FT_TP110/assets/4406087/476291c0-5adf-4842-8385-89b8dcba6696)
+
 
 4. **Création des Commandes Script :**
    - Créez cinq commandes script de type action.
