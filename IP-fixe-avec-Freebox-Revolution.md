@@ -8,7 +8,7 @@ Exemple ici
 
 Comme l'indique l'illustration, l'adresse IP ici est 192.168.0.41
 
-Pour mémoire lorsque vous branchez un équipement WIFI (ici la prise Tapo) la première chose que l'équipement fait c'est de rechercher une borne WIFI souvent dans la maison c'est la Box de notre opérateur, l'équipement s'y connecte en demandant une adresse IP que la box va lui donner pour un certains temps (bau) nous allons donc agir à ce niveau pour que la box à la demande de l'équipement fournisse alors toujours la même adresse. Chez moi le réseau commence à 192.168.0.1 (c'est l'adresse du routeur et de ma box) celle-ci répond aussi sur l'adresse 192.168.0.254 j'ai décidé chez moi qu'à partir de 70 ce serait les prises réseau, j'ai donc fixé des baux statiques pour mes prises c'est avec l'adresse mac que la freebox ou le DHCP peut reconnaitre l'équipement et lui donner une adresse fixe. 
+Pour mémoire lorsque vous branchez un équipement WIFI (ici la prise Tapo) la première chose que l'équipement fait c'est de rechercher une borne WIFI souvent dans la maison c'est la Box de notre opérateur, l'équipement s'y connecte en demandant une adresse IP que la box va lui donner pour un certains temps (bail) nous allons donc agir à ce niveau pour que la box à la demande de l'équipement fournisse alors toujours la même adresse. Chez moi le réseau commence à 192.168.0.1 (c'est l'adresse du routeur et de ma box) celle-ci répond aussi sur l'adresse 192.168.0.254 j'ai décidé chez moi qu'à partir de 70 ce serait les prises réseau, j'ai donc fixé des baux statiques pour mes prises c'est avec l'adresse mac que la freebox ou le DHCP peut reconnaitre l'équipement et lui donner une adresse fixe. 
 
 Sur la freebox il suffit d'aller dans la partie DHCP 
 
