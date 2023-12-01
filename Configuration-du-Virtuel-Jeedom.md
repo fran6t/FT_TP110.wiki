@@ -1,11 +1,14 @@
-# Configuration du Plugin Script pour le Projet FT_TP110
+# Configuration du Virtuel Jeedom
 
-Pour configurer le plugin Script pour le projet FT_TP110, suivez ces étapes :
+Pour configurer ce virtuel suivez les étapes suivantes :
 
-1. **Vérifiez l'existence du Plugin :**
-   Si vous avez déjà le plugin, vous pouvez passer directement à l'étape suivante. Si non, installez le plugin officiel du market Jeedom en utilisant l'icône située en bas de l'image ci-dessous.
+Pour fonctionner, ce virtuel repose sur deux autres objets, un objet Script c'est lui qui réellement permet de faire les actions comme la mise en route ou l'arret de la prise, et l'objet MQTT qui permet d'obtenir le rafraichissement de la puissance qui traverse la prise
 
-   ![Plugin Script sur le market Jeedom](https://github.com/fran6t/FT_TP110/assets/4406087/501fe1ee-7365-4048-a09b-fca18a4020b4)
+1. **Rendez vous dans la partie gestion des virtuels :**
+   Les virtuels sont rangés dans la catégorie "Programmation". Accédez à "Plugins" -> "Programmation" -> "Virtuel" et cliquez sur l'icône "Ajouter".
+
+![Creation-Objet-Jeedom-Virtuel-0](https://github.com/fran6t/FT_TP110/assets/4406087/7d2df66f-f5c2-4134-b314-b2571cc10378)
+
 
 2. **Installation du Plugin Script :**
    Une fois installé, le plugin sera rangé dans la catégorie "Programmation". Accédez à "Plugins" -> "Programmation" -> "Script" et cliquez sur l'icône "Ajouter".
