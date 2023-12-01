@@ -1,1 +1,1 @@
-Cette première version de doc est faite pour l'usage du script avec l'option mqtt, cela doit fonctionner aussi sans mqtt mais dans ce cas seule la partie Script est interressante
+Cette première version de doc est faite pour l'usage du script avec l'option mqtt, cela doit fonctionner aussi sans mqtt mais dans ce cas seule la partie [Utilisation Plugin officiel Script Jeedom](https://github.com/fran6t/FT_TP110/wiki/Utilisation-Plugin-officiel-Script-Jeedom) est interressante
