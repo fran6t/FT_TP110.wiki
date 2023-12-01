@@ -2,5 +2,9 @@ Deux étapes ou une seule si vous avez déjà le plugin script il suffira direct
 
 Si vous n'avez pas déjà le plugin il faut utiliser le plugin script officiel du market Jeedom icone en bas de l'image ci-dessous 
 
+<img src="https://github.com/fran6t/FT_TP110/assets/4406087/501fe1ee-7365-4048-a09b-fca18a4020b4" alt="Plugin Script sur le market Jeedom" width="500"/>
 
-![0-Script-Officiel](https://github.com/fran6t/FT_TP110/assets/4406087/501fe1ee-7365-4048-a09b-fca18a4020b4)
+Le plugin une fois installé se trouve rangé dans la catégorie "Programmation"
+Il faut dons se rendre dans "Plugins" -- >  "Programmation" --> "Script" et l'icône "Ajouter"
+
+![Creation-Objet-Jeedom-Script-1](https://github.com/fran6t/FT_TP110/assets/4406087/4b05f4ca-ec34-48d9-a6a9-5222731d6741)
